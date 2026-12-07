@@ -1,7 +1,11 @@
 version: 2
+registries:
+  gradle-plugin-portal:
+    type: gradle-plugin-portal
 updates:
   - package-ecosystem: gradle
     directory: /
+    registries: ["gradle-plugin-portal"]
     schedule:
       interval: monthly
     commit-message:
@@ -21,6 +25,7 @@ updates:
       interval: monthly
     commit-message:
       prefix: "ci"
+      include: scope
     groups:
       actions-all:
         patterns:
